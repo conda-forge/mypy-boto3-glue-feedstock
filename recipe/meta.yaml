@@ -1,5 +1,5 @@
 {% set name = "mypy-boto3-glue" %}
-{% set version = "1.45.0" %}
+{% set version = "1.45.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: cd88db31355aba33c7c583baa6628a09b47459cecd9f451074cc76ae68d0ec0a
+  sha256: 6e7a0f58cf06e66a06e17acbb9410a572828ed0316c53f1389686c7738e742c7
 
 build:
   noarch: python
